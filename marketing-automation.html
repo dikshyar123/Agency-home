@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Automation Agency</title>
+  <link rel="icon" type="image/x-icon" href="/assets/img/Black White Minimal Simple Modern Creative Studio Ego Logo.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    body {
+      font-family: "Inter", sans-serif;
+      background-color: #fffdf9;
+      color: #222222;
+    }
+    .heading-serif {
+      font-family: "Playfair Display", serif;
+      font-style: italic;
+    }
+    .heading-sans {
+      font-family: "Inter", sans-serif;
+      font-weight: 600;
+    }
+    .cta-button-black:hover {
+      background-color: #333333;
+    }
+    .cta-button-outline {
+      border: 1px solid #d1d5db;
+      color: #222222;
+      border-radius: 9999px;
+      padding: 0.75rem 1.5rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      transition: all 0.2s;
+    }
+    .cta-button-outline:hover {
+      border-color: #9ca3af;
+    }
+    .demo-button {
+      background-color: #ff5c00;
+      color: white;
+      border-radius: 9999px;
+      padding: 0.5rem 1.25rem;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      transition: all 0.2s;
+    }
+    .polygon-label {
+      clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+    }
+    .clip-hexagon {
+  clip-path: polygon(
+    25% 6.7%, 75% 6.7%, 
+    100% 50%, 75% 93.3%, 
+    25% 93.3%, 0% 50%
+  );
+    }
+    @font-face {
+  font-family: 'Graphik';
+  src: url('/fonts/Graphik-Regular.woff2') format('woff2'),
+       url('/fonts/Graphik-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Mobile dropdown menu styles */
+    #mobileMenu {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background-color: #efe9d7;
+      z-index: 50;
+      padding: 1rem;
+      border-bottom-left-radius: 0.5rem;
+      border-bottom-right-radius: 0.5rem;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Responsive dropdown menu */
+    @media (max-width: 768px) {
+      #dropdownMenu {
+        width: 90vw !important;
+        left: -45vw !important;
+        flex-direction: column !important;
+        gap: 1.5rem !important;
+        padding: 1rem !important;
+      }
+    }
+
+  </style>
+</head>
+<body>
+  <!-- Main Content -->
+  <main class="bg-[#efe9d7]  polygon-label">
+    <header class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex justify-between items-center relative">
+      <div class="flex items-center">
+        <div class="rounded-full">
+          <img src="assets/img/logo.png" class="navlogo h-30 w-auto" alt="Automation Agency Logo">
+        </div>
+      </div>
+
+      <!-- Mobile hamburger icon -->
+      <div class="md:hidden flex items-center" id="hamburgerToggle">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6">
+          <path d="M3 12h18M3 6h18M3 18h18"/>
+        </svg>
+      </div>
+
+      <!-- Desktop menu -->
+      <nav class="hidden md:flex items-center space-x-8">
+        <div class="flex items-center space-x-1">
+          <span class="font-medium text-lg">Products</span>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4">
+            <path d="m6 9 6 6 6-6" />
+          </svg>
+        </div>
+
+<!-- Dropdown Menu -->
+<div class="relative group" id="dropdownWrapper">
+  <div class="flex items-center space-x-1" id="dropdownToggle">
+    <span class="font-semibold text-lg">Solutions</span>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4">
+      <path d="m6 9 6 6 6-6" />
+    </svg>
+  </div>
+
+  <!-- Dropdown Menu Content aligned to right -->
+<div id="dropdownMenu" class="absolute right-0 mt-3 w-[680px] bg-white border border-black rounded-lg shadow-md z-50 hidden px-8 py-6 flex justify-between text-sm text-gray-900">
+    <div>
+      <h4 class="text-base font-semibold mb-2">By Industry</h4>
+      <ul class="space-y-2 text-sm font-semibold">
+        <li><a href="for-coaches-and-speakers.html" class="hover:text-orange-600">Coaches & Speakers</a></li>
+        <li><a href="for-professional-service-providers.html" class="hover:text-orange-600">Professional Service Providers</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="text-base font-semibold mb-2">By Platform</h4>
+      <ul class="space-y-2 text-sm font-semibold">
+        <li><a href="active-campaign-expert-consultants.html" class="hover:text-orange-600">ActiveCampaign</a></li>
+        <li><a href="keap-experts-consultants.html" class="hover:text-orange-600">Keap</a></li>
+        <li><a href="ontraport-expert-consultants.html" class="hover:text-orange-600">Ontraport</a></li>
+        <li><a href="others.html" class="text-orange-600 font-semibold hover:underline">Others →</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="text-base font-semibold mb-2">By Skill</h4>
+      <ul class="space-y-2 text-sm font-semibold">
+        <li><a href="graphic-design.html" class="hover:text-orange-600">Graphic Design</a></li>
+        <li><a href="video-editing.html" class="hover:text-orange-600">Video Editing</a></li>
+        <li><a href="website-development.html" class="hover:text-orange-600">Website Development</a></li>
+        <li><a href="marketing-automation.html" class="hover:text-orange-600">Marketing Automation</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+        <span class="font-medium text-lg">Pricing</span>
+        <div class="bg-orange-400 text-white px-6 py-2 rounded-full flex items-center">
+          Get a Demo
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 ml-1">
+            <path d="m6 9 6 6 6-6" />
+          </svg>
+        </div>
+      </nav>
+
+      <!-- Mobile menu -->
+      <nav class="md:hidden w-full hidden absolute top-full left-0 z-50 bg-[#efe9d7] shadow-md" id="mobileMenu">
+        <div class="flex flex-col space-y-4 p-4">
+          <a href="#" class="block font-medium text-gray-800 hover:text-orange-600">Products</a>
+          <div class="relative">
+            <button class="flex items-center justify-between w-full font-medium text-gray-800 hover:text-orange-600">
+              Solutions
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div class="mt-2 pl-4 border-l-2 border-gray-300 space-y-2 hidden" id="mobileSolutionsMenu">
+              <div class="mb-3">
+                <h4 class="text-base font-semibold mb-1">By Industry</h4>
+                <ul class="space-y-1 text-sm font-medium">
+                  <li><a href="for-coaches-and-speakers.html" class="hover:text-orange-600">Coaches & Speakers</a></li>
+                  <li><a href="for-professional-service-providers.html" class="hover:text-orange-600">Professional Service Providers</a></li>
+                </ul>
+              </div>
+              <div class="mb-3">
+                <h4 class="text-base font-semibold mb-1">By Platform</h4>
+                <ul class="space-y-1 text-sm font-medium">
+                  <li><a href="active-campaign-expert-consultants.html" class="hover:text-orange-600">ActiveCampaign</a></li>
+                  <li><a href="keap-experts-consultants.html" class="hover:text-orange-600">Keap</a></li>
+                  <li><a href="ontraport-expert-consultants.html" class="hover:text-orange-600">Ontraport</a></li>
+                  <li><a href="others.html" class="text-orange-600 font-semibold hover:underline">Others →</a></li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="text-base font-semibold mb-1">By Skill</h4>
+                <ul class="space-y-1 text-sm font-medium">
+                  <li><a href="graphic-design.html" class="hover:text-orange-600">Graphic Design</a></li>
+                  <li><a href="video-editing.html" class="hover:text-orange-600">Video Editing</a></li>
+                  <li><a href="website-development.html" class="hover:text-orange-600">Website Development</a></li>
+                  <li><a href="marketing-automation.html" class="hover:text-orange-600">Marketing Automation</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <a href="#" class="block font-medium text-gray-800 hover:text-orange-600">Pricing</a>
+          <div class="bg-orange-400 text-white px-6 py-2 rounded-full text-lg flex items-center justify-center">
+            Get a Demo
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 ml-1">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 py-12">
+            <div class="flex flex-col md:flex-row items-start justify-start gap-6">
+      
+              <!-- Text Section -->
+              <div class="text-center md:text-left">
+                <h1 class="heading-serif md:text-[130px] text-[2.5rem] sm:text-[7rem] font-bold ">
+                 Marketing 
+                </h1>
+                <h1 class="heading-serif md:text-[130px] text-[2.5rem] sm:text-[7rem] font-bold">
+                  <span class="font-bold">Automation</span>
+                </h1>
+                <div class="flex flex-wrap gap-4 mt-6 justify-center md:justify-start">
+                  <a href="#"
+                    class="inline-flex items-center bg-black text-white text-sm md:text-base font-medium px-10 py-6 rounded-full border border-black hover:bg-transparent hover:text-black hover:border-black-600 transition duration-300">
+                    Get Started Now!
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                    </svg>
+                  </a>
+                </div>
+                
+              </div>
+               <!-- Image Section - Now on the Left -->
+               <div class="flex-shrink-0">
+                <img src="assets/img/Marketing-Automation-image.png" alt="Team member" class="w-[400px] h-[400px] object-contain" />
+               </div>
+      
+            </div>
+          </div>
+        </div>
+      </section>
+      
+       
+</main>
+<section class="bg-white text-center py-16 px-4">
+  <br>
+  <div class="grid grid-cols-2 lg:grid-cols-6 gap-11 max-w-7xl mx-auto justify-items-center">
+    <!-- First row (4 items) -->
+    <img src="assets/img/zapier.webp" alt="Clickfunnels" class="h-14 block" />
+    <img src="assets/img/gotowebinar.webp" alt="thrivecart" class="h-14 block" />
+    <img src="assets/img/appointmentcore.png" alt="woocommerce" class="h-14 block" />
+    <img src="assets/img/leadpages.png" alt="kajabi" class="h-14 block" />
+    <img src="assets/img/zapier.webp" alt="Clickfunnels" class="h-14 block" />
+    <img src="assets/img/gotowebinar.webp" alt="thrivecart" class="h-14 block" />
+    <img src="assets/img/appointmentcore.png" alt="woocommerce" class="h-14 block" />
+    <img src="assets/img/leadpages.png" alt="kajabi" class="h-14 block" />
+    <img  src="assets/img/zapier.webp" alt="Clickfunnels" class="h-14 block" />
+    <img src="assets/img/gotowebinar.webp" alt="thrivecart" class="h-14 block" />
+    <img src="assets/img/appointmentcore.png" alt="woocommerce" class="h-14 block" />
+    <img src="assets/img/leadpages.png" alt="kajabi" class="h-14 block" />
+  
+    <!-- Full-width row for the last 3 images centered -->
+    <div class="col-span-full flex justify-center gap-11 flex-wrap">
+      <img src="assets/img/plusthis.png" alt="calendy" class="h-14 block" />
+      <img src="assets/img/wordpress.webp" alt="WordPress" class="h-14 block" />
+
+    </div>
+  </div>
+  </section>
+
+<section class="px-6 mt-52 md:px-24">
+  <!-- Heading -->
+  <div class="text-center mb-12">
+    <h2 class="text-4xl md:text-5xl font-bold text-gray-900">What We Do:</h2>
+  </div>
+
+  <!-- Alternating Blocks -->
+  <div class="space-y-32">
+
+    <!-- Repeating Structure Starts Here -->
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+      <!-- Text Left -->
+      <div>
+        <h3 class="text-7xl font-semibold mb-4">Short Multi-page Document</h3>
+        <p class="md:text-xl lg:text-2xl font-light text-black mb-6">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus maxime corporis consequuntur accusamus, dolorem error illum aut culpa?</p>
+      </div>
+      <!-- Image Right -->
+      <div class="flex justify-center">
+        <img src="assets/img/we-secure-image.jpg" alt="Short Documents" class="max-w-full">
+      </div>
+    </div>
+
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+      <!-- Image Left -->
+      <div class="flex justify-center">
+        <img src="assets/img/product-image.webp" alt="Document Examples" class="max-w-full">
+      </div>
+      <!-- Text Right -->
+      <div>
+        <h3 class="text-7xl font-semibold mb-4">Edit Existing Page</h3>
+        <p class="text-xl font-light text-black mb-6">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus maxime corporis consequuntur accusamus, dolorem error illum aut culpa?</p>
+      </div>
+    </div>
+
+    <!-- image/text accordingly -->
+
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h3 class="text-7xl font-semibold mb-4">Short Multi-page Document</h3>
+        <p class="text-xl font-light text-black mb-6">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus maxime corporis consequuntur accusamus, dolorem error illum aut culpa?</p>
+      </div>
+      <div class="flex justify-center">
+        <img src="assets/img/eight-common-image.jpg" alt="Short Documents" class="max-w-full">
+      </div>
+    </div>
+
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+      <div class="flex justify-center">
+        <img src="assets/img/be-page-image.jpg" alt="Document Examples" class="max-w-full">
+      </div>
+      <div>
+        <h3 class="text-7xl font-semibold mb-4">Document</h3>
+        <p class="text-xl font-light text-black mb-6">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus maxime corporis consequuntur accusamus, dolorem error illum aut culpa?</p>
+      </div>
+    </div>
+<!--  -->
+      <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h3 class="text-7xl font-semibold mb-4">Short Multi-page Document</h3>
+        <p class="text-xl font-light text-black mb-6">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus maxime corporis consequuntur accusamus, dolorem error illum aut culpa?</p>
+      </div>
+      <div class="flex justify-center">
+        <img src="assets/img/eight-common-image.jpg" alt="Short Documents" class="max-w-full">
+      </div>
+    </div>
+    <!--  -->
+     <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+      <div class="flex justify-center">
+        <img src="assets/img/be-page-image.jpg" alt="Document Examples" class="max-w-full">
+      </div>
+      <div>
+        <h3 class="text-7xl font-semibold mb-4">Document</h3>
+        <p class="text-xl font-light text-black mb-6">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus maxime corporis consequuntur accusamus, dolorem error illum aut culpa?</p>
+      </div>
+    </div>
+    <!--  -->
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center ">
+      <div>
+        <h3 class="text-7xl font-semibold mb-4">Short Multi-page Document</h3>
+        <p class="text-xl font-light text-black mb-6">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus maxime corporis consequuntur accusamus, dolorem error illum aut culpa?</p>
+      </div>
+      <div class="flex justify-center">
+        <img src="assets/img/eight-common-image.jpg" alt="Short Documents" class="max-w-full">
+      </div>
+    </div>
+  </div>
+  <br> <br> <br>
+ <section class="flex items-center justify-center ">
+  <a href="#"
+     class="bg-black text-white border border-black px-8 py-4 rounded-full text-lg font-medium transition-all duration-300 hover:bg-transparent hover:text-black">
+    View More Customer Stories
+  </a>
+</section>
+
+
+</section>
+
+<br/>
+<br/>
+<br/>
+
+
+<section class="bg-[#f2f1ed] py-16">
+  <div class="max-w-7xl flex flex-col lg:flex-row items-center gap-12 px-4">
+    
+    <!-- Image Section -->
+    <div class="relative lg:w-3/5 w-full mb-6 lg:mb-0">
+      <img src="assets/img/Myers_testimonial_img.jpg" alt="Testimonial" class="w-full rounded-3xl h-auto" />
+    </div>
+    
+    <!-- Text Section -->
+    <div class="text-left lg:w-3/5 lg:pl-10">
+      <p class="text-[#00aaff] font-bold text-xl mb-6">
+        SAMANTHA RILEY - THE ACCELERANT GROUP
+      </p>
+      <p class="text-[20px] md:text-[30px] leading-tight text-gray-800 font-normal Graphik Medium mb-10">
+        I've been with Automation Agency since day 1, and every day they help me tick items off my to-do list whether it's graphics, web tasks, or sales automations. I totally recommend these guys.
+      </p>
+      <a href="#" class="inline-flex items-center bg-[#00aaff] text-white text-lg font-medium px-8 py-4 rounded-full transition-all duration-200">
+        View More Customer Stories
+        <span class="ml-2">→</span>
+      </a>
+    </div>
+    
+  </div>
+</section>
+<!-- Rating Box -->
+<div class="fixed bottom-20 left-4 md:bottom-24 md:left-6">
+    <div class="bg-white rounded-xl shadow-md px-4 py-3 box-sizew-[125px] md:w-[200px] text-sm md:text-base">
+      <div class="text-yellow-400 shadow-amber-400 rounded-2xl text-lg md:text-xl mb-1">★★★★★</div>
+      <div class="text-black font-semibold">Automation Agency</div>
+      <div class="text-black">
+        is rated <strong>5/5</strong> from <strong>122</strong> reviews & testimonials.
+      </div>
+    </div>
+  
+    <!-- Green Star Icon Below -->
+    <div class="mt-2 flex justify-start">
+      <div class="bg-green-500 w-12 h-12 md:w-14 md:h-14 rounded-full flex items-center justify-center shadow-md">
+        <svg class="w-6 h-6 md:w-7 md:h-7 text-white" fill="currentColor" viewBox="0 0 20 20">
+          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.157 3.561a1 1 0 00.95.69h3.75c.969 0 1.371 1.24.588 1.81l-3.033 2.203a1 1 0 00-.364 1.118l1.157 3.561c.3.921-.755 1.688-1.538 1.118L10 13.347l-3.033 2.203c-.783.57-1.838-.197-1.538-1.118l1.157-3.561a1 1 0 00-.364-1.118L3.189 8.988c-.783-.57-.38-1.81.588-1.81h3.75a1 1 0 00.95-.69l1.157-3.561z" />
+        </svg>
+      </div>
+    </div>
+  </div>
+  <!-- Footer -->
+  <footer class="bg-[#dfd5b4] wave-bg pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Logo and Client Login -->
+      <div class="flex flex-col sm:flex-row justify-between items-center mb-12 gap-6">
+        <!-- Logo -->
+        <div class="flex items-center">
+          <img src="assets/img/logo.png" alt="Automation Agency Logo" class="h-16 sm:h-20 w-auto mr-3" />
+        </div>
+
+        <!-- Client Login Button -->
+        <a href="#"
+          class="flex items-center border border-[#222] text-[#222] px-5 py-2 rounded-full hover:bg-[#222] hover:text-white transition-colors">
+          Client Log-in
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A13.937 13.937 0 0112 15c2.577 0 4.973.729 6.879 1.981M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+          </svg>
+        </a>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+          <!-- Company Info -->
+          <div>
+            <div class="flex items-center mb-6">
+              <div class="ml-2">
+                <div class="text-[#222222] font-bold text-lg leading-none">OUR SERVICES</div>
+              </div>
+            </div>
+            <ul class="list-none">
+              <li><a href="#" class="text-gray-700 hover:text-orange-500">For Entrepreneurs</a></li>
+            </ul>
+          </div>
+          
+          <!-- Quick Links -->
+          <div>
+            <h4 class="text-xl font-bold mb-6">COMPANY</h4>
+            <ul class="space-y-3 list-none">
+              <li><a href="#" class="text-gray-700 hover:underline hover:text-orange-500">Why Automation Agency</a></li>
+              <li><a href="#" class="text-gray-700 hover:underline hover:text-orange-500"> Automation Agency vs</a></li>
+              <li><a href="#" class="text-gray-700 hover:underline hover:text-orange-500">Online Business Manager</a></li>
+              <li><a href="#" class="text-gray-700 hover:underline hover:text-orange-500">Customer Stories</a></li>
+              <li><a href="#" class="text-gray-700 hover:underline hover:text-orange-500">Contact Us</a></li>
+            </ul>
+          </div>
+          
+          <!-- Services -->
+          <div>
+            <h4 class="text-lg font-bold mb-6">RESOURCES</h4>
+            <ul class="space-y-3 list-none">
+              <li><a href="#" class="text-gray-700 hover:underline hover:text-[#e36600]">Client Login</a></li>
+              <li><a href="#" class="text-gray-700 hover:underline hover:text-[#e36600]">Book A Call</a></li>
+              <li><a href="#" class="text-gray-700 hover:underline hover:text-[#e36600]">Watch Demo</a></li>
+              <li><a href="#" class="text-gray-700 hover:underline hover:text-[#e36600]">Design Portfolio</a></li>
+              <li><a href="#" class="text-gray-700 hover:underline hover:text-[#e36600]">Supported Platforms</a></li>
+              <li><a href="#" class="text-gray-700 hover:underline hover:text-[#e36600]">FAQ</a></li>
+              <li><a href="#" class="text-gray-700 hover:underline hover:text-[#e36600]">Blogs</a></li>
+            </ul>
+          </div>
+          
+          <!-- Contact -->
+          <div>
+            <h4 class="text-lg font-bold mb-6">PARTNER WITH US</h4>
+            <ul class="list-none">
+              <li><a href="#" class="text-gray-700 hover:text-[#e49468]">Affiliate Program</a></li>
+            </ul>
+          </div>
+        </div>
+        
+        <!-- Bottom bar -->
+        <div class="border-t border-[#222] pt-6 mt-6">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-center">
+            <!-- Social Icons -->
+            <div class="flex justify-center md:justify-start space-x-6">
+              <a href="https://www.facebook.com" class="bg-black text-white hover:bg-orange-500 rounded-full p-3 flex items-center justify-center w-10 h-10" aria-label="Facebook">
+                <i class="fab fa-facebook-f text-xl"></i>
+              </a>
+              <a href="www.twitter.com" class="bg-black text-white hover:text-orange-500 rounded-full p-3 flex items-center justify-center w-10 h-10" aria-label="Twitter">
+                <i class="fab fa-twitter text-xl"></i>
+              </a>
+              <a href="www.linkedin.com" class="bg-black text-white hover:text-orange-500 rounded-full p-3 flex items-center justify-center w-10 h-10" aria-label="LinkedIn">
+                <i class="fab fa-linkedin-in text-xl"></i>
+              </a>
+              <a href="www.instagram" class="bg-black text-white hover:text-orange-500 rounded-full p-3 flex items-center justify-center w-10 h-10" aria-label="Instagram">
+                <i class="fab fa-instagram text-xl"></i>
+              </a>
+            </div>
+
+            <!-- Copyright -->
+            <p class="text-center text-sm text-black">
+              &copy; 2025 Automation Agency - All Rights Reserved.
+            </p>
+
+            <!-- Legal Links -->
+            <div class="flex flex-wrap justify-center md:justify-end gap-4 text-sm text-black">
+              <a href="#" class="hover:text-[#00B2E3] transition-colors">Terms of Service</a>
+              <a href="#" class="hover:text-[#00B2E3] transition-colors">Privacy Policy</a>
+              <a href="#" class="hover:text-[#00B2E3] transition-colors">Cookie Policy</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    // Dropdown menu functionality
+ const toggle = document.getElementById('dropdownToggle');
+  const menu = document.getElementById('dropdownMenu');
+  const icon = toggle.querySelector('svg');
+  const wrapper = document.getElementById('dropdownWrapper');
+
+  // Toggle on click
+  toggle.addEventListener('click', (e) => {
+    e.stopPropagation();
+    menu.classList.toggle('hidden');
+    icon.classList.toggle('rotate-180'); // rotate chevron
+  });
+
+  // Close when clicking outside
+  document.addEventListener('click', (e) => {
+    if (!wrapper.contains(e.target)) {
+      menu.classList.add('hidden');
+      icon.classList.remove('rotate-180');
+    }
+  });
+    
+    // Toggle hamburger menu visibility
+    document.getElementById('hamburgerToggle').addEventListener('click', function() {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.toggle('hidden');
+    });
+    
+    // Mobile solutions dropdown
+    document.querySelectorAll('#mobileMenu button').forEach(button => {
+      button.addEventListener('click', function() {
+        const submenu = document.getElementById('mobileSolutionsMenu');
+        submenu.classList.toggle('hidden');
+      });
+    });
+  </script>
+</body>
+</html>

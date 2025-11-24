@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Automation Agency</title>
+  <link rel="icon" type="image/x-icon" href="/assets/img/Black White Minimal Simple Modern Creative Studio Ego Logo.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        body {
+            background-color: #fffdf9;
+            color: #222222;
+        }
+        .heading-serif {
+            font-family: "Playfair Display", serif;
+            font-style: italic;
+        }
+        .heading-sans {
+            font-family: "Inter", sans-serif;
+            font-weight: 600;
+        }
+        .cta-button-black:hover {
+            background-color: #333333;
+        }
+        .cta-button-outline {
+            border: 1px solid #d1d5db;
+            color: #222222;
+            border-radius: 9999px;
+            padding: 0.75rem 1.5rem;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            transition: all 0.2s;
+        }
+        .cta-button-outline:hover {
+            border-color: #9ca3af;
+        }
+        .demo-button {
+            background-color: #ff5c00;
+            color: white;
+            border-radius: 9999px;
+            padding: 0.5rem 1.25rem;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            transition: all 0.2s;
+        }
+        .polygon-label {
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+        }
+        .clip-hexagon {
+            clip-path: polygon(
+                25% 6.7%, 75% 6.7%, 
+                100% 50%, 75% 93.3%, 
+                25% 93.3%, 0% 50%
+            );
+        }
+        
+ /* Mobile dropdown menu styles */
+    #mobileMenu {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background-color: #efe9d7;
+      z-index: 50;
+      padding: 1rem;
+      border-bottom-left-radius: 0.5rem;
+      border-bottom-right-radius: 0.5rem;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Responsive dropdown menu */
+    @media (max-width: 768px) {
+      #dropdownMenu {
+        width: 90vw !important;
+        left: -45vw !important;
+        flex-direction: column !important;
+        gap: 1.5rem !important;
+        padding: 1rem !important;
+      }
+    }
+
+    </style>
+</head>
+<body>
+
+  <!-- Main Content -->
+    <main class="bg-[#efe9d7] polygon-label">
+    <header class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex justify-between items-center relative">
+      <div class="flex items-center">
+        <div class="rounded-full">
+          <img src="assets/img/logo.png" class="navlogo h-30 w-auto" alt="Automation Agency Logo">
+        </div>
+      </div>
+
+      <!-- Mobile hamburger icon -->
+      <div class="md:hidden flex items-center" id="hamburgerToggle">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6">
+          <path d="M3 12h18M3 6h18M3 18h18"/>
+        </svg>
+      </div>
+
+      <!-- Desktop menu -->
+      <nav class="hidden md:flex items-center space-x-8">
+        <div class="flex items-center space-x-1">
+          <span class="font-medium text-lg">Products</span>
+          
+        </div>
+
+<!-- Dropdown Menu -->
+<div class="relative group" id="dropdownWrapper">
+  <div class="flex items-center space-x-1" id="dropdownToggle">
+    <span class="font-medium text-lg">Solutions</span>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4">
+      <path d="m6 9 6 6 6-6" />
+    </svg>
+  </div>
+
+  <!-- Dropdown Menu Content aligned to right -->
+<div id="dropdownMenu" class="absolute right-0 mt-3 w-[680px] bg-white border border-black rounded-lg shadow-md z-50 hidden px-8 py-6 flex justify-between text-sm text-gray-900">
+    <div>
+      <h4 class="text-base font-semibold mb-2">By Industry</h4>
+      <ul class="space-y-2 text-sm font-semibold">
+        <li><a href="for-coaches-and-speakers.html" class="hover:text-orange-600">Coaches & Speakers</a></li>
+        <li><a href="for-professional-service-providers.html" class="hover:text-orange-600">Professional Service Providers</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="text-base font-semibold mb-2">By Platform</h4>
+      <ul class="space-y-2 text-sm font-semibold">
+        <li><a href="active-campaign-expert-consultants.html" class="hover:text-orange-600">ActiveCampaign</a></li>
+        <li><a href="keap-experts-consultants.html" class="hover:text-orange-600">Keap</a></li>
+        <li><a href="ontraport-expert-consultants.html" class="hover:text-orange-600">Ontraport</a></li>
+        <li><a href="others.html" class="text-orange-600 font-semibold hover:underline">Others →</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="text-base font-semibold mb-2">By Skill</h4>
+      <ul class="space-y-2 text-sm font-semibold">
+        <li><a href="graphic-design.html" class="hover:text-orange-600">Graphic Design</a></li>
+        <li><a href="video-editing.html" class="hover:text-orange-600">Video Editing</a></li>
+        <li><a href="website-development.html" class="hover:text-orange-600">Website Development</a></li>
+        <li><a href="marketing-automation.html" class="hover:text-orange-600">Marketing Automation</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+        <span class="font-medium text-lg">Pricing</span>
+        <div class="bg-orange-400 text-white px-6 py-2 rounded-full text-lg flex items-center">
+          Get a Demo
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 ml-1">
+            <path d="m6 9 6 6 6-6" />
+          </svg>
+        </div>
+      </nav>
+
+      <!-- Mobile menu -->
+      <nav class="md:hidden w-full hidden absolute top-full left-0 z-50 bg-[#efe9d7] shadow-md" id="mobileMenu">
+        <div class="flex flex-col space-y-4 p-4">
+          <a href="#" class="block font-medium text-gray-800 hover:text-orange-600">Products</a>
+          <div class="relative">
+            <button class="flex items-center justify-between w-full font-medium text-gray-800 hover:text-orange-600">
+              Solutions
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div class="mt-2 pl-4 border-l-2 border-gray-300 space-y-2 hidden" id="mobileSolutionsMenu">
+              <div class="mb-3">
+                <h4 class="text-base font-semibold mb-1">By Industry</h4>
+                <ul class="space-y-1 text-sm font-medium">
+                  <li><a href="for-coaches-and-speakers.html" class="hover:text-orange-600">Coaches & Speakers</a></li>
+                  <li><a href="for-professional-service-providers.html" class="hover:text-orange-600">Professional Service Providers</a></li>
+                </ul>
+              </div>
+              <div class="mb-3">
+                <h4 class="text-base font-semibold mb-1">By Platform</h4>
+                <ul class="space-y-1 text-sm font-medium">
+                  <li><a href="active-campaign-expert-consultants.html" class="hover:text-orange-600">ActiveCampaign</a></li>
+                  <li><a href="keap-experts-consultants.html" class="hover:text-orange-600">Keap</a></li>
+                  <li><a href="ontraport-expert-consultants.html" class="hover:text-orange-600">Ontraport</a></li>
+                  <li><a href="others.html" class="text-orange-600 font-semibold hover:underline">Others →</a></li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="text-base font-semibold mb-1">By Skill</h4>
+                <ul class="space-y-1 text-sm font-medium">
+                  <li><a href="graphic-design.html" class="hover:text-orange-600">Graphic Design</a></li>
+                  <li><a href="video-editing.html" class="hover:text-orange-600">Video Editing</a></li>
+                  <li><a href="website-development.html" class="hover:text-orange-600">Website Development</a></li>
+                  <li><a href="marketing-automation.html" class="hover:text-orange-600">Marketing Automation</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <a href="#" class="block font-medium text-gray-800 hover:text-orange-600">Pricing</a>
+          <div class="bg-orange-400 text-white px-6 py-2 rounded-full flex items-center justify-center">
+            Get a Demo
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 ml-1">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </div>
+        </div>
+      </nav>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 gap-8 py-12">
+          <div class="flex flex-col md:flex-row items-center justify-between">
+            <!-- Text Section -->
+            <div class="pt-6 text-center md:text-left">
+              <h1 class="text-[2.5rem] sm:text-[3rem] md:text-[4rem] lg:text-[5rem] xl:text-[6rem] font-bold leading-[1.1]">
+                Need Expert<br />
+                <span class="font-bold">Help With</span><br />
+                <span class="heading-serif font-bold">ActiveCampaign?</span>
+              </h1>
+
+              <p class="text-gray-800 text-base md:text-xl lg:text-2xl mt-4 max-w-lg leading-snug">
+                Don't have the skills and time to set up and manage this powerful marketing automation tool? Our team of ActiveCampaign specialists are ready to help you!
+              </p>
+
+              <div class="flex flex-wrap justify-center md:justify-start gap-4 mt-6">
+                <a href="#"
+                  class="inline-flex items-center bg-black text-white text-sm md:text-base font-medium px-6 sm:px-10 py-4 sm:py-6 rounded-full hover:bg-transparent hover:border hover:border-black transition duration-200">
+                  Get Started Now!
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2" fill="none"
+                    viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            
+            <!-- Image Section -->
+            <div class="mt-8 md:mt-[-200px] flex justify-center">
+              <img src="assets/img/AC.webp" alt="ActiveCampaign" class="w-[250px] h-[250px] sm:w-[300px] sm:h-[300px] md:w-[400px] md:h-[400px]" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>  
+  </main>
+
+  <!-- Ways Section -->
+  <section class="py-12 px-4">
+    <div class="max-w-7xl mx-auto text-center">
+      <h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-2"> 
+        <span class="heading-serif">6 Ways </span> We Help Coaches And 
+      </h2>
+      <p class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold mb-12"> Speakers Get More Done Faster</p>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-[50px] lg:gap-[75px]">
+        <!-- Card 1 -->
+        <div class="p-4">
+          <div class="flex justify-center mb-4">
+            <img src="assets/img/GadgetIcon.webp" alt="Automation Icon" class="h-auto w-auto text-orange-500">
+          </div>
+          <h3 class="text-xl text-center font-semibold mb-2">Build A Beautiful WordPress
+            Website That Converts</h3>
+            <br>
+          <p class="text-lg text-start font-light">Need a new website? Is your website in desperate need of a makeover? </p>
+          <br>
+          <ul class="text-gray-600 space-y-2 font-light text-start text-lg">
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Capture More Qualified Leads With Funnels</span></li>
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Do you need more leads?</span></li>
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Create Quizzes and Lead Magnets</span></li>
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Organize Leads-Capturing Webinars</span></li>
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Implement Automated Chatbots</span></li>
+</ul>
+
+        </div>
+
+        <!-- Card 2 -->
+        <div class="p-4">
+          <div class="flex justify-center mb-4">
+            <img src="assets/img/FunnelIcon-1.webp" alt="Analytics Icon" class="h-auto w-auto text-orange-500">
+          </div>
+          <h3 class="text-xl text-center font-semibold mb-2">Capture More Qualified Leads With Funnels</h3>
+          <br>
+          <p class="text-lg text-start font-light">Do you need more leads? Do you want to convert more leads into sales?</p>
+          <br>
+          <ul class="text-gray-600 space-y-2 font-light text-start text-lg">
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Capture More Qualified Leads With Funnels</span></li>
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Do you need more leads?</span></li>
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Create Quizzes and Lead Magnets</span></li>
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Organize Leads-Capturing Webinars</span></li>
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Implement Automated Chatbots</span></li>
+</ul>
+
+        </div>
+
+        <!-- Card 3 -->
+        <div class="p-4">
+          <div class="flex justify-center mb-4">
+            <img src="assets/img/RobotIcon.png" alt="Support Icon" class="h-auto w-auto text-orange-500">
+          </div>
+          <h3 class="text-xl text-center font-semibold mb-2">Offer Better Support With Chat and CRM Tools</h3>
+          <br>
+          <p class="text-lg text-start font-light">Professional Design For Your Docs And Social Media</p>
+          <br>
+         <ul class="text-gray-600 space-y-2 font-light text-start text-lg">
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Capture More Qualified Leads With Funnels</span></li>
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Do you need more leads?</span></li>
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Create Quizzes and Lead Magnets</span></li>
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Organize Leads-Capturing Webinars</span></li>
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Implement Automated Chatbots</span></li>
+</ul>
+
+        </div>
+
+        <!-- Card 4 -->
+        <div class="p-4">
+          <div class="flex justify-center mb-4">
+            <img src="assets/img/ManageIcon.webp" alt="Icon" class="h-auto w-auto text-orange-500">
+          </div>
+          <h3 class="text-xl text-center font-semibold mb-2">
+            Automate Your Client Onboarding Process
+          </h3>
+          <br>
+          <p class="text-lg text-start font-light">How many hours would you save if you could automate client on-boarding?</p>
+          <br>
+          <ul class="text-gray-600 space-y-2 font-light text-start text-lg">
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Capture More Qualified Leads With Funnels</span></li>
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Do you need more leads?</span></li>
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Create Quizzes and Lead Magnets</span></li>
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Organize Leads-Capturing Webinars</span></li>
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Implement Automated Chatbots</span></li>
+</ul>
+
+        </div>
+
+        <!-- Card 5  -->
+        <div class="p-4">
+          <div class="flex justify-center mb-4">
+            <img src="assets/img/DesignIcon.webp" alt="Icon" class="h-auto w-auto text-orange-500">
+          </div>
+          <h3 class="text-xl text-center font-semibold mb-2">
+            Make Your Life Easier With Automation Technology
+          </h3>
+          <br>
+          <p class="text-lg text-start font-light">Do you want to focus on the more important tasks such as coaching clients, speaking at events, and building relationships?</p>
+          <br>
+         <ul class="text-gray-600 space-y-2 font-light text-start text-lg">
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Capture More Qualified Leads With Funnels</span></li>
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Do you need more leads?</span></li>
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Create Quizzes and Lead Magnets</span></li>
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Organize Leads-Capturing Webinars</span></li>
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Implement Automated Chatbots</span></li>
+</ul>
+
+        </div>
+
+        <!-- Card 6 -->
+        <div class="p-4">
+          <div class="flex justify-center mb-4">
+            <img src="assets/img/AutomationICon.png" alt="Icon" class="h-auto w-auto text-orange-500">
+          </div>
+          <h3 class="text-xl text-center font-semibold mb-2">
+            Provide Support For Most Popular Online Marketing Platforms
+          </h3>
+          <br>
+          <p class="text-lg text-start font-light">Need help with any of these platforms or integrating these tools together?</p><br>
+          <ul class="text-gray-600 space-y-2 font-light text-start text-lg">
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Capture More Qualified Leads With Funnels</span></li>
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Do you need more leads?</span></li>
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Create Quizzes and Lead Magnets</span></li>
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Organize Leads-Capturing Webinars</span></li>
+  <li class="flex items-start"><span class="text-orange-500 mt-1">●</span><span class="pl-2">Implement Automated Chatbots</span></li>
+</ul>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Landing Pages Section -->
+  <section class="bg-[#f9f6f1] py-16 px-4 sm:px-6 md:px-12 lg:px-24">
+    <!-- Heading -->
+    <div class="text-center mb-8">
+      <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-[4rem] font-bold leading-[1.1]">
+        We also build highly-converting</h1> <br>
+        <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-[4rem] font-bold leading-[1.1]">landing pages that capture</h1> <br>
+        <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-[4rem] font-bold leading-[1.1]">more leads into your</h1><br>
+        <h1 class="heading-serif text-2xl sm:text-3xl md:text-4xl lg:text-[4rem] font-bold leading-[1.1]">ActiveCampaign database.</h1>
+      
+    </div>
+
+    <div class="flex flex-col md:flex-row-reverse items-center gap-6 sm:gap-10">
+      <!-- Text Content -->
+      <div class="md:w-1/2 text-gray-800 space-y-4 text-center md:text-left">
+        <h3 class="text-lg font-bold text-green-600">
+          SEE OUR FULL LIST
+        </h3>
+
+        <p class="font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-black">Of ActiveCampaign Task Ideas</p>
+        <br>
+      
+        <!-- Green Button -->
+        <button class="bg-green-600 hover:bg-green-700 text-white font-semibold py-2 px-6 rounded-full shadow">
+          Get a Free Copy Here →
+        </button>
+      </div>
+
+      <!-- Image -->
+      <div class="md:w-1/2 flex justify-center mt-6 md:mt-0">
+        <img src="assets/img/427507-Outsourced-Task-Ideas-For-Business-AC-768x819.png" alt="Task Ideas" class="rounded-lg w-full max-w-[350px] md:max-w-[450px] h-auto" />
+      </div>
+    </div>
+  </section> 
+
+  <!-- Integration Section -->
+  <section class="bg-white text-center py-16 px-4">
+    <h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold text-black">We Can Help You Integrate Your</h2>
+    <h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold heading-serif text-black mb-12">ActiveCampaign</h2>
+    <br>
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6 md:gap-8 lg:gap-11 justify-items-center max-w-7xl mx-auto">
+      <img src="assets/img/logo-clickfunnels.webp" alt="Clickfunnels" class="h-6 sm:h-8" />
+      <img src="assets/img/thrivecart.webp" alt="thrivecart" class="h-6 sm:h-8" />
+      <img src="assets/img/woocommerce.webp" alt="woocommerce" class="h-6 sm:h-8" />
+      <img src="assets/img/kajabi.webp" alt="kajabi" class="h-6 sm:h-8" />
+      <img src="assets/img/calendly-icon.webp" alt="calendy" class="h-6 sm:h-8" />
+      <img src="assets/img/zoom-150x34.webp" alt="Zoom" class="h-6 sm:h-8" />
+      <img src="assets/img/2560px-WordPress_logo.webp" alt="wordpress" class="h-6 sm:h-8" />
+      <img src="assets/img/wordpress.webp" alt="WordPress" class="h-6 sm:h-8" />
+      <img src="assets/img/gotowebinar.webp" alt="gotowebinar" class="h-6 sm:h-8" />
+      <img src="assets/img/scheduleonce.webp" alt="schedule" class="h-6 sm:h-8" />
+    </div>
+
+    <div class="mt-12">
+      <button class="bg-black text-white hover:text-black hover:border-black px-8 sm:px-12 md:px-16 py-3 sm:py-4 md:py-5 rounded-full text-base sm:text-lg hover:bg-transparent transition duration-200 border border-transparent ">
+        See All Platforms →
+      </button>
+    </div>
+  </section>
+
+  <!-- Certified Experts Section -->
+  <section class="bg-[#f9f6f1] text-center py-16 px-4">
+    <!-- Heading 1 -->
+    <h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold text-black">Certified ActiveCampaign Experts</h2>
+
+    <!-- Heading 2 -->
+    <h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold heading-serif text-black mb-12">Ready To Help You</h2>
+
+    <!-- Image in the middle -->
+    <img 
+      src="assets/img/ac-certified-consultant.webp" 
+      alt="Certified Expert" 
+      class="mx-auto my-8 w-[200px] sm:w-[250px] md:w-[300px] h-auto" 
+    />
+    <br>
+    <!-- Button -->
+    <button class="bg-sky-600 text-white hover:text-black hover:border-sky-600 px-8 sm:px-12 md:px-16 py-3 sm:py-4 md:py-5 rounded-full text-base sm:text-lg hover:bg-transparent transition duration-200 border border-transparent ">
+      Get Started Now →
+    </button>
+  </section>
+
+  <!-- How it Works Section -->
+  <section class="bg-white py-12">
+    <br> <br> <br>
+    <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-[4rem] heading-serif text-center font-semibold mb-2">How it Works</h1>
+    <br>
+    <!-- 3-step process -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center px-4 sm:px-6 md:px-12 lg:px-24">
+      
+      <!-- Step 1 -->
+      <div>
+        <div class="text-orange-500 text-3xl mb-2"></div>
+        <img src="assets/img/op-how-icon1.webp" alt="Submit Task" class="mx-auto mb-2 w-auto h-auto">
+        <p class="text-gray-800 font-medium">Submit your task via email, web portal or Slack</p>
+      </div>
+  
+      <!-- Step 2 -->
+      <div>
+        <div class="text-orange-500 text-3xl mb-2"></div>
+        <img src="assets/img/op-how-icon2.webp" alt="Work Magic" class="mx-auto mb-2 w-auto h-auto">
+        <p class="text-gray-800 font-medium">Wait for us to work our magic (usually 2 to 4 business days)</p>
+      </div>
+  
+      <!-- Step 3 -->
+      <div>
+        <div class="text-orange-500 text-3xl mb-2"></div>
+        <img src="assets/img/op-how-icon3.webp" alt="Approve" class="mx-auto mb-2 w-auto h-auto">
+        <p class="text-gray-800 font-medium">Approve and have us move on to your next task</p>
+      </div>
+    </div>
+    <br> 
+    <div class="flex justify-center mt-8">
+      <button class="bg-orange-500 text-white text-sm md:text-base font-medium px-8 sm:px-12 md:px-20 py-3 sm:py-4 rounded-full border border-orange-500 hover:bg-transparent hover:text-orange-500 transition duration-300">
+        Watch Demo →
+      </button>
+    </div>
+  </section>
+
+  <!-- Money Back Guarantee Section -->
+  <section class="bg-[#f9f6f1] py-16 px-4 sm:px-6 md:px-12 lg:px-24">
+    <!-- Testimonial Block 1 -->
+    <div class="flex flex-col md:flex-row items-center gap-6 sm:gap-10">
+      <!-- Text Content -->
+      <div class="space-y-4 text-center md:text-left">
+        <h3 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold text-black">
+          30-Day Money Back
+        </h3>
+        <h3 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold text-black">
+          Guarantee
+        </h3>
+        <br>
+
+        <p class="text-lg sm:text-xl text-gray-600">The easiest way to know if we're a good fit for your needs is to try us!</p>
+
+        <p class="text-lg sm:text-xl text-gray-600">Simply sign up, submit your first few ActiveCampaign tasks and better understand how we work. If you realise within the first 30 days that we're not a good fit, cancel and request a full refund.</p>
+
+        <p class="text-lg sm:text-xl text-gray-600">There's absolutely no risk to you to give us a go.</p>
+      </div>
+
+      <!-- Image -->
+      <div class="md:w-1/2 flex justify-center mt-6 md:mt-0">
+        <img src="assets/img/money-back-guarantee-logo.webp" alt="money-back-guarantee-logo" class="rounded-lg w-48 sm:w-60 md:w-72 h-auto" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Additional Services Section -->
+  <section class="bg-white py-12 px-4">
+    <div class="max-w-7xl mx-auto text-center">
+      <h2 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-2">Plus We Do So Much More </h2>
+      <p class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold mb-12">
+        Than Just ActiveCampaign!
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-[50px] lg:gap-[75px] text-left">
+        <!-- Card 1 -->
+        <div class="flex flex-col sm:flex-row items-start gap-4">
+          <div class="p-4 shrink-0 flex justify-center sm:justify-start w-full sm:w-auto">
+            <img src="assets/img/web-icon-orange.png" alt="Automation Icon" class="h-16 w-16 sm:h-20 sm:w-20">
+          </div>
+          <div>
+            <h3 class="text-xl font-semibold mb-2">WordPress</h3>
+            <p class="text-lg font-light mb-2">Build a beautiful WordPress website that converts, while reducing the risk of website downtime with daily backups, and stopping site hacking with regular updates and security scans.</p>
+            <ul class="text-gray-600 font-light space-y-1 text-lg mb-2">
+              <li>🟠 Set Up Professional WordPress Websites</li>
+              <li>🟠 Troubleshoot & Make Changes To Your Existing WordPress Website</li>
+              <li>🟠 Maintain Your WordPress Website's Plugins, Keep It Up-To-Date And Secure</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="flex flex-col sm:flex-row items-start gap-4">
+          <div class="p-4 shrink-0 flex justify-center sm:justify-start w-full sm:w-auto">
+            <img src="assets/img/graphic-icon-orange.png" alt="Analytics Icon" class="h-16 w-16 sm:h-20 sm:w-20">
+          </div>
+          <div>
+            <h3 class="text-xl font-semibold mb-2">Graphic Design</h3>
+            <p class="text-lg font-light mb-2">Our team of creative graphic designers and visual production experts work with various software, such as Illustrator, Photoshop, InDesign, and Canva, to produce beautiful artwork to make your brand stand out.</p>
+            <ul class="text-gray-600 font-light space-y-1 text-lg mb-2">
+              <li>🟠 Design Enticing Social Media Images</li>
+              <li>🟠 Create Professionally Designed Flyers, eBooks, Documents and PDFs</li>
+              <li>🟠 Produce Effective PowerPoint Presentations & Other Branding Elements</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="flex flex-col sm:flex-row items-start gap-4">
+          <div class="p-4 shrink-0 flex justify-center sm:justify-start w-full sm:w-auto">
+            <img src="assets/img/video-editing-icon.png" alt="Support Icon" class="h-16 w-16 sm:h-20 sm:w-20">
+          </div>
+          <div>
+            <h3 class="text-xl font-semibold mb-2">Video Editing</h3>
+            <p class="text-lg font-light mb-2">Video marketing has been trending for a while and it's here to stay. More and more videos are consumed every day. Leverage our team of professional videographers to help you edit and generate more engaging videos for your website and social media channels.</p>
+            <ul class="text-gray-600 font-light space-y-1 text-lg mb-2">
+              <li>🟠 Add Intros And Outros To Your Videos</li>
+              <li>🟠 Create Video Headlines And Captions</li>
+              <li>🟠 Split Larger Videos Into Smaller Clips</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonial Section -->
+  <section class="bg-[#efe9d7] py-20 px-4">
+    <div class="max-w-6xl mx-auto flex flex-col lg:flex-row items-center justify-center gap-8 lg:gap-16 text-center lg:text-left">
+      
+      <!-- Larger Hexagon Image -->
+      <div class="w-48 h-48 sm:w-56 sm:h-56 md:w-64 md:h-64 relative flex-shrink-0">
+        <img src="assets/img/2.png" alt="Customer Image"
+            class="w-full h-full object-cover">
+      </div>
+
+      <!-- Testimonial Text -->
+      <div class="max-w-2xl">
+        <h4 class="text-green-700 font-semibold uppercase text-sm tracking-wide mb-4">
+          David Jenyns - Systemology
+        </h4>
+        <p class="text-gray-900 text-xl sm:text-2xl leading-relaxed mb-6 font-light">
+          Bang for buck, speed and quality of service – you can't beat Automation Agency. 
+          Do yourself a favour, sign up and watch your tech frustrations disappear. 
+          I've hired people on Upwork, Fiverr, Freelancers and tried quite a few services 
+          offering tech support and while I've had some success here and there... nothing 
+          compares to Automation Agency – they're awesome and I highly recommend it.
+        </p>
+        <a href="#" class="inline-block bg-green-600 text-white px-6 py-3 rounded-full font-medium hover:bg-green-700 transition">
+          View More Customer Stories →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="bg-white py-12 px-4 sm:px-6">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8 items-start">
+      
+      <!-- Left Column -->
+      <div>
+        <h2 class="text-3xl sm:text-4xl font-bold mb-6 leading-snug">
+          <span class="text-3xl sm:text-4xl">Common</span> <br />
+          <span class="font-semibold heading-serif text-3xl sm:text-4xl">Questions</span>
+        </h2>
+        <p class="text-gray-700 text-lg sm:text-xl mb-6 leading-relaxed">
+          These are some our most asked questions which should help you get to know us better. If you still have questions feel free to 
+          <a href="#" class="text-sky-400">email us</a> directly!
+        </p>
+        <button class="bg-sky-400 text-white px-6 py-3 rounded-full text-lg sm:text-xl hover:bg-blue-600 transition">
+          Explore Our Plans →
+        </button>
+      </div>
+
+      <!-- Right Column: FAQ -->
+      <div class="md:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-8 text-start">
+        <div>
+          <h3 class="font-bold text-lg sm:text-xl text-black">Do I Have To Commit To An Ongoing Contract?</h3>
+          <p class="text-gray-700 mt-2 text-base sm:text-lg md:text-xl leading-relaxed">
+            No. You can cancel anytime and there are no contracts to sign, setup fees or cancellation fees.
+          </p>
+        </div>
+        <div>
+          <h3 class="font-bold text-lg sm:text-xl text-black">I'm Not Sure If What I Want Done Is Included, What Should I Do?</h3>
+          <p class="text-gray-700 mt-2 text-base sm:text-lg md:text-xl leading-relaxed">
+            Sign up, request it and if it's not something we can do we'll refund your money. Or 
+            <a href="#" class="text-sky-400 underline">email us</a> first to ask.
+          </p>
+        </div>
+        <div>
+          <h3 class="font-bold text-lg sm:text-xl text-black">What's Included as a Task?</h3>
+          <p class="text-gray-700 mt-2 text-base sm:text-lg md:text-xl leading-relaxed">
+            A task is defined as something one of our developers or designers can do within 1 hour of direct action and isn't listed on our 
+            <a href="#" class="text-sky-400 underline">"What's Not A Task"</a> list.
+          </p>
+        </div>
+        <div>
+          <h3 class="font-bold text-lg sm:text-xl text-black">Can I Use You For Client Work?</h3>
+          <p class="text-gray-700 mt-2 text-base sm:text-lg md:text-xl leading-relaxed">
+            Yes, but only through our partner programs of either our referral program or reseller program. 
+            <a href="#" class="text-sky-400">Contact us</a> to learn more.
+          </p>
+        </div>
+      </div>
+    </div>
+    <br><br>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="bg-gray-100 py-16 px-4">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-center gap-8">
+      
+      <!-- Text Section -->
+      <div class="text-center">
+        <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-[4rem] font-semibold text-gray-900 leading-tight">
+          Need Support From
+          <span class="heading-serif"> Our Dedicated</span> <br> <br>
+          <span class="heading-serif"> ActiveCampaign Specialists?</span> 
+        </h2>
+        <br>
+        <!-- Buttons Section -->
+        <div class="flex justify-center gap-4 mt-8">
+          <!-- Left Button -->
+          <button class="bg-orange-500 hover:bg-transparent hover:border-2 hover:border-orange-500 hover:text-orange-500 text-white px-8 sm:px-12 md:px-24 py-3 rounded-full font-medium text-base sm:text-lg shadow-md border-2 border-transparent transition">
+            Pricing →
+          </button>
+        </div>
+      </div>
+    </div>
+    <br> 
+  </section>
+
+<!-- Rating Box -->
+<div class="fixed bottom-20 left-4 md:bottom-24 md:left-6">
+    <div class="bg-white rounded-xl shadow-md px-4 py-3 box-sizew-[125px] md:w-[200px] text-sm md:text-base">
+      <div class="text-yellow-400 shadow-amber-400 rounded-2xl text-lg md:text-xl mb-1">★★★★★</div>
+      <div class="text-black font-semibold">Automation Agency</div>
+      <div class="text-black">
+        is rated <strong>5/5</strong> from <strong>122</strong> reviews & testimonials.
+      </div>
+    </div>
+  
+    <!-- Green Star Icon Below -->
+    <div class="mt-2 flex justify-start">
+      <div class="bg-green-500 w-12 h-12 md:w-14 md:h-14 rounded-full flex items-center justify-center shadow-md">
+        <svg class="w-6 h-6 md:w-7 md:h-7 text-white" fill="currentColor" viewBox="0 0 20 20">
+          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.157 3.561a1 1 0 00.95.69h3.75c.969 0 1.371 1.24.588 1.81l-3.033 2.203a1 1 0 00-.364 1.118l1.157 3.561c.3.921-.755 1.688-1.538 1.118L10 13.347l-3.033 2.203c-.783.57-1.838-.197-1.538-1.118l1.157-3.561a1 1 0 00-.364-1.118L3.189 8.988c-.783-.57-.38-1.81.588-1.81h3.75a1 1 0 00.95-.69l1.157-3.561z" />
+        </svg>
+      </div>
+    </div>
+  </div>
+  <!-- Mobile Rating Box (Smaller and at the bottom) -->
+  <div class="fixed bottom-4 right-4 z-10 md:hidden">
+    <div class="bg-white rounded-xl shadow-md px-3 py-2 w-[150px] text-xs">
+      <div class="text-yellow-400 text-base mb-1">★★★★★</div>
+      <div class="text-black font-semibold">Automation Agency</div>
+      <div class="text-black">
+        is rated <strong>5/5</strong> from <strong>122</strong> reviews
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-[#dfd5b4] wave-bg pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Logo and Client Login -->
+      <div class="flex flex-col sm:flex-row justify-between items-center mb-12 gap-6">
+        <!-- Logo -->
+        <div class="flex items-center">
+          <img src="assets/img/logo.png" alt="Automation Agency Logo" class="h-16 sm:h-20 w-auto mr-3" />
+        </div>
+
+        <!-- Client Login Button -->
+        <a href="#"
+          class="flex items-center border border-[#222] text-[#222] px-5 py-2 rounded-full hover:bg-[#222] hover:text-white transition-colors">
+          Client Log-in
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A13.937 13.937 0 0112 15c2.577 0 4.973.729 6.879 1.981M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+          </svg>
+        </a>
+      </div>
+      
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+        <!-- Company Info -->
+        <div>
+          <div class="flex items-center mb-6">
+            <div class="ml-2">
+              <div class="text-[#222222] font-bold text-lg leading-none">OUR SERVICES</div>
+            </div>
+          </div>
+          <ul class="space-y-2">
+            <li><a href="#" class="text-gray-700 hover:text-orange-400">For Entrepreneurs</a></li>
+          </ul>
+        </div>
+        
+        <!-- Quick Links -->
+        <div>
+          <h4 class="text-xl font-bold mb-6">COMPANY</h4>
+          <ul class="space-y-3">
+            <li><a href="#" class="text-gray-700 hover:underline hover:text-orange-400">Why Automation Agency</a></li>
+            <li><a href="#" class="text-gray-700 hover:underline hover:text-orange-400"> Automation Agency vs</a></li>
+            <li><a href="#" class="text-gray-700 hover:underline hover:text-orange-400">Online Business Manager</a></li>
+            <li><a href="#" class="text-gray-700 hover:underline hover:text-orange-400">Customer Stories</a></li>
+            <li><a href="#" class="text-gray-700 hover:underline hover:text-orange-400">Contact Us</a></li>
+          </ul>
+        </div>
+        
+        <!-- Services -->
+        <div>
+          <h4 class="text-lg font-bold mb-6">RESOURCES</h4>
+          <ul class="space-y-3">
+            <li><a href="#" class="text-gray-700 hover:underline hover:text-[#e36600]">Client Login</a></li>
+            <li><a href="#" class="text-gray-700 hover:underline hover:text-[#e36600]">Book A Call</a></li>
+            <li><a href="#" class="text-gray-700 hover:underline hover:text-[#e36600]">Watch Demo</a></li>
+            <li><a href="#" class="text-gray-700 hover:underline hover:text-[#e36600]">Design Portfolio</a></li>
+            <li><a href="#" class="text-gray-700 hover:underline hover:text-[#e36600]">Supported Platforms</a></li>
+            <li><a href="#" class="text-gray-700 hover:underline hover:text-[#e36600]">FAQ</a></li>
+            <li><a href="#" class="text-gray-700 hover:underline hover:text-[#e36600]">Blogs</a></li>
+          </ul>
+        </div>
+        
+        <!-- Contact -->
+        <div>
+          <h4 class="text-lg font-bold mb-6">PARTNER WITH US</h4>
+          <ul class="space-y-2">
+            <li><a href="#" class="text-gray-700 hover:underline hover:text-[#e49468]">Affiliate Program</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <!-- Bottom bar -->
+      <div class="border-t border-[#222] pt-6 mt-6">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-center">
+          <!-- Social Icons -->
+          <div class="flex justify-center md:justify-start space-x-6">
+            <a href="https://www.facebook.com" class="bg-black text-white hover:bg-orange-400 rounded-full p-3 flex items-center justify-center w-10 h-10" aria-label="Facebook">
+              <i class="fab fa-facebook-f text-xl"></i>
+            </a>
+            <a href="www.twitter.com" class="bg-black text-white hover:text-orange-400 rounded-full p-3 flex items-center justify-center w-10 h-10" aria-label="Twitter">
+              <i class="fab fa-twitter text-xl"></i>
+            </a>
+            <a href="www.linkedin.com" class="bg-black text-white hover:text-orange-400 rounded-full p-3 flex items-center justify-center w-10 h-10" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in text-xl"></i>
+            </a>
+            <a href="www.instagram" class="bg-black text-white hover:text-orange-400 rounded-full p-3 flex items-center justify-center w-10 h-10" aria-label="Instagram">
+              <i class="fab fa-instagram text-xl"></i>
+            </a>
+          </div>
+
+          <!-- Copyright -->
+          <p class="text-center text-sm text-black">
+            &copy; 2025 Automation Agency - All Rights Reserved.
+          </p>
+
+          <!-- Legal Links -->
+          <div class="flex justify-center md:justify-end space-x-6 text-sm text-black">
+            <a href="#" class="hover:text-orange-400 transition-colors">Terms of Service</a>
+            <a href="#" class="hover:text-orange-400 transition-colors">Privacy Policy</a>
+            <a href="#" class="hover:text-orange-400 transition-colors">Cookie Policy</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('dropdownToggle');
+  const menu = document.getElementById('dropdownMenu');
+  const icon = toggle.querySelector('svg');
+  const wrapper = document.getElementById('dropdownWrapper');
+
+  // Toggle on click
+  toggle.addEventListener('click', (e) => {
+    e.stopPropagation();
+    menu.classList.toggle('hidden');
+    icon.classList.toggle('rotate-180'); // rotate chevron
+  });
+
+  // Close when clicking outside
+  document.addEventListener('click', (e) => {
+    if (!wrapper.contains(e.target)) {
+      menu.classList.add('hidden');
+      icon.classList.remove('rotate-180');
+    }
+  });
+    
+    // Toggle hamburger menu visibility
+    document.getElementById('hamburgerToggle').addEventListener('click', function() {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.toggle('hidden');
+    });
+    // Mobile solutions dropdown
+    document.querySelectorAll('#mobileMenu button').forEach(button => {
+      button.addEventListener('click', function() {
+        const submenu = document.getElementById('mobileSolutionsMenu');
+        submenu.classList.toggle('hidden');
+      });
+    });
+  </script>
+</body>
+</html>
